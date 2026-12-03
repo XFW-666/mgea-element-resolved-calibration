@@ -1,0 +1,4 @@
+corpus,random_coverage,holdout_global_macro,holdout_global_incidence,holdout_matched_macro,pilot10_coverage,q90_halfwidth,global_full_width
+expt_gap,0.9003,0.8203,0.7757,0.837,0.9106,1.1551,2.31
+steels,0.9038,0.8497,0.7983,0.8205,0.9095,313.0719,626.144
+phonons,0.9012,0.7471,0.6781,0.7742,0.912,111.7916,223.583

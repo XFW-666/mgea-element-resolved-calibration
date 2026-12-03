@@ -1,0 +1,13 @@
+{
+  "composition": {
+    "random": 56.451460368277225,
+    "loeo": 103.85209344369014,
+    "ratio": 1.839670626165937
+  },
+  "composition_plus_structure": {
+    "random": 51.54140184632005,
+    "loeo": 97.9073051412151,
+    "ratio": 1.899585607569296
+  },
+  "n_structure_features": 9
+}

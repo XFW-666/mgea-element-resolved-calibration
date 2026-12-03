@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite both the article and this archive."
+title: "Data and code for: Random splits do not certify new chemistry: element-resolved calibration and its limits in materials property models"
+version: 1.0.0
+date-released: 2026-12-03
+license: CC-BY-4.0
+authors:
+  - family-names: "Xue"
+    given-names: "Fangwei"
+    affiliation: "School of Clinical and Basic Medicine, Shandong First Medical University, Jinan, Shandong 250117, China"
+  - family-names: "Zhao"
+    given-names: "Shengran"
+    affiliation: "School of Clinical and Basic Medicine, Shandong First Medical University, Jinan, Shandong 250117, China"
+  - family-names: "Zhang"
+    given-names: "Qingyu"
+    affiliation: "Institute of Brain Science and Brain-inspired Research, Shandong First Medical University, Jinan, Shandong 250117, China"
+  - family-names: "Xu"
+    given-names: "Shiguan"
+    affiliation: "School of Nursing, Shandong First Medical University, Tai'an, Shandong 271000, China"
+  - family-names: "Gao"
+    given-names: "Minghui"
+    affiliation: "School of Pharmacy, Shandong First Medical University, Jinan, Shandong 250117, China"
+  - family-names: "Han"
+    given-names: "Peilin"
+    affiliation: "School of Clinical and Basic Medicine, Shandong First Medical University, Jinan, Shandong 250117, China"
+references:
+  - type: article
+    title: "Random splits do not certify new chemistry: element-resolved calibration and its limits in materials property models"
+    authors:
+      - family-names: "Xue"
+        given-names: "Fangwei"
+      - family-names: "Zhao"
+        given-names: "Shengran"
+      - family-names: "Zhang"
+        given-names: "Qingyu"
+      - family-names: "Xu"
+        given-names: "Shiguan"
+      - family-names: "Gao"
+        given-names: "Minghui"
+      - family-names: "Han"
+        given-names: "Peilin"
+    year: 2026
+    journal: "Materials Genome Engineering Advances"

@@ -1,0 +1,5 @@
+corpus,split,auc,balanced_accuracy
+glass,random,0.9499,0.8606
+glass,element_holdout,0.7572,0.675
+expt_is_metal,random,0.9765,0.9258
+expt_is_metal,element_holdout,0.9379,0.8629

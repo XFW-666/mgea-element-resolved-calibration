@@ -1,0 +1,1236 @@
+{
+  "expt_gap": {
+    "compound_ratio": 1.6745333194938132,
+    "cluster_sizes": [
+      1004,
+      587,
+      567,
+      166,
+      275,
+      127,
+      186,
+      1692
+    ],
+    "cluster_weighted_inflation": 1.6779547146872735,
+    "cluster_macro_inflation": 1.2312224984273952,
+    "coverage_macro": 0.8202687318409886,
+    "coverage_incidence": 0.7756872164398185,
+    "coverage_median": 0.8834752702260072,
+    "coverage_meta_macro": 0.8369587005522483,
+    "coverage_oracle_macro": 0.9044033839924225,
+    "pilot": {
+      "5": {
+        "macro": 0.8363789877110458,
+        "n_elements": 20,
+        "per_element": [
+          {
+            "element": "O",
+            "n": 1090,
+            "coverage": 0.8265437788018434
+          },
+          {
+            "element": "Se",
+            "n": 676,
+            "coverage": 0.8323025335320418
+          },
+          {
+            "element": "S",
+            "n": 652,
+            "coverage": 0.8340417310664605
+          },
+          {
+            "element": "Te",
+            "n": 418,
+            "coverage": 0.8403268765133172
+          },
+          {
+            "element": "Cu",
+            "n": 390,
+            "coverage": 0.8468571428571429
+          },
+          {
+            "element": "Ga",
+            "n": 371,
+            "coverage": 0.8423224043715848
+          },
+          {
+            "element": "In",
+            "n": 366,
+            "coverage": 0.8363296398891967
+          },
+          {
+            "element": "Ge",
+            "n": 354,
+            "coverage": 0.8382808022922635
+          },
+          {
+            "element": "Li",
+            "n": 346,
+            "coverage": 0.8434604105571847
+          },
+          {
+            "element": "P",
+            "n": 340,
+            "coverage": 0.8537014925373134
+          },
+          {
+            "element": "Sb",
+            "n": 338,
+            "coverage": 0.8242492492492492
+          },
+          {
+            "element": "Ba",
+            "n": 269,
+            "coverage": 0.8278787878787878
+          },
+          {
+            "element": "Si",
+            "n": 260,
+            "coverage": 0.8270980392156864
+          },
+          {
+            "element": "Sn",
+            "n": 258,
+            "coverage": 0.8202569169960475
+          },
+          {
+            "element": "B",
+            "n": 238,
+            "coverage": 0.826802575107296
+          },
+          {
+            "element": "As",
+            "n": 235,
+            "coverage": 0.8445217391304348
+          },
+          {
+            "element": "Bi",
+            "n": 232,
+            "coverage": 0.8377753303964758
+          },
+          {
+            "element": "Al",
+            "n": 224,
+            "coverage": 0.8386529680365297
+          },
+          {
+            "element": "Cd",
+            "n": 224,
+            "coverage": 0.8472831050228311
+          },
+          {
+            "element": "Zn",
+            "n": 213,
+            "coverage": 0.8388942307692306
+          }
+        ]
+      },
+      "10": {
+        "macro": 0.9099611063221836,
+        "n_elements": 20,
+        "per_element": [
+          {
+            "element": "O",
+            "n": 1090,
+            "coverage": 0.9107638888888888
+          },
+          {
+            "element": "Se",
+            "n": 676,
+            "coverage": 0.9156681681681681
+          },
+          {
+            "element": "S",
+            "n": 652,
+            "coverage": 0.9114875389408101
+          },
+          {
+            "element": "Te",
+            "n": 418,
+            "coverage": 0.9156985294117648
+          },
+          {
+            "element": "Cu",
+            "n": 390,
+            "coverage": 0.9216710526315791
+          },
+          {
+            "element": "Ga",
+            "n": 371,
+            "coverage": 0.9048199445983378
+          },
+          {
+            "element": "In",
+            "n": 366,
+            "coverage": 0.9104213483146069
+          },
+          {
+            "element": "Ge",
+            "n": 354,
+            "coverage": 0.9090552325581396
+          },
+          {
+            "element": "Li",
+            "n": 346,
+            "coverage": 0.9076488095238097
+          },
+          {
+            "element": "P",
+            "n": 340,
+            "coverage": 0.9221060606060605
+          },
+          {
+            "element": "Sb",
+            "n": 338,
+            "coverage": 0.8944207317073172
+          },
+          {
+            "element": "Ba",
+            "n": 269,
+            "coverage": 0.9047683397683397
+          },
+          {
+            "element": "Si",
+            "n": 260,
+            "coverage": 0.9051600000000001
+          },
+          {
+            "element": "Sn",
+            "n": 258,
+            "coverage": 0.9027620967741936
+          },
+          {
+            "element": "B",
+            "n": 238,
+            "coverage": 0.9044956140350877
+          },
+          {
+            "element": "As",
+            "n": 235,
+            "coverage": 0.9181777777777776
+          },
+          {
+            "element": "Bi",
+            "n": 232,
+            "coverage": 0.9113063063063064
+          },
+          {
+            "element": "Al",
+            "n": 224,
+            "coverage": 0.9139018691588785
+          },
+          {
+            "element": "Cd",
+            "n": 224,
+            "coverage": 0.9052336448598132
+          },
+          {
+            "element": "Zn",
+            "n": 213,
+            "coverage": 0.909655172413793
+          }
+        ]
+      },
+      "20": {
+        "macro": 0.9048865600472811,
+        "n_elements": 20,
+        "per_element": [
+          {
+            "element": "O",
+            "n": 1090,
+            "coverage": 0.8975467289719625
+          },
+          {
+            "element": "Se",
+            "n": 676,
+            "coverage": 0.9122408536585366
+          },
+          {
+            "element": "S",
+            "n": 652,
+            "coverage": 0.8995015822784811
+          },
+          {
+            "element": "Te",
+            "n": 418,
+            "coverage": 0.9088442211055276
+          },
+          {
+            "element": "Cu",
+            "n": 390,
+            "coverage": 0.9067297297297299
+          },
+          {
+            "element": "Ga",
+            "n": 371,
+            "coverage": 0.9038319088319089
+          },
+          {
+            "element": "In",
+            "n": 366,
+            "coverage": 0.9030924855491329
+          },
+          {
+            "element": "Ge",
+            "n": 354,
+            "coverage": 0.9048802395209582
+          },
+          {
+            "element": "Li",
+            "n": 346,
+            "coverage": 0.9055061349693251
+          },
+          {
+            "element": "P",
+            "n": 340,
+            "coverage": 0.9149062499999999
+          },
+          {
+            "element": "Sb",
+            "n": 338,
+            "coverage": 0.9065880503144654
+          },
+          {
+            "element": "Ba",
+            "n": 269,
+            "coverage": 0.8998192771084337
+          },
+          {
+            "element": "Si",
+            "n": 260,
+            "coverage": 0.9033541666666668
+          },
+          {
+            "element": "Sn",
+            "n": 258,
+            "coverage": 0.9085714285714288
+          },
+          {
+            "element": "B",
+            "n": 238,
+            "coverage": 0.8940137614678899
+          },
+          {
+            "element": "As",
+            "n": 235,
+            "coverage": 0.9097674418604652
+          },
+          {
+            "element": "Bi",
+            "n": 232,
+            "coverage": 0.9087264150943396
+          },
+          {
+            "element": "Al",
+            "n": 224,
+            "coverage": 0.8984313725490196
+          },
+          {
+            "element": "Cd",
+            "n": 224,
+            "coverage": 0.9085294117647058
+          },
+          {
+            "element": "Zn",
+            "n": 213,
+            "coverage": 0.9028497409326423
+          }
+        ]
+      },
+      "30": {
+        "macro": 0.904000087777673,
+        "n_elements": 20,
+        "per_element": [
+          {
+            "element": "O",
+            "n": 1090,
+            "coverage": 0.898193396226415
+          },
+          {
+            "element": "Se",
+            "n": 676,
+            "coverage": 0.9061222910216717
+          },
+          {
+            "element": "S",
+            "n": 652,
+            "coverage": 0.9002733118971061
+          },
+          {
+            "element": "Te",
+            "n": 418,
+            "coverage": 0.9038402061855669
+          },
+          {
+            "element": "Cu",
+            "n": 390,
+            "coverage": 0.9099722222222223
+          },
+          {
+            "element": "Ga",
+            "n": 371,
+            "coverage": 0.8999266862170089
+          },
+          {
+            "element": "In",
+            "n": 366,
+            "coverage": 0.9038839285714286
+          },
+          {
+            "element": "Ge",
+            "n": 354,
+            "coverage": 0.9055092592592593
+          },
+          {
+            "element": "Li",
+            "n": 346,
+            "coverage": 0.905996835443038
+          },
+          {
+            "element": "P",
+            "n": 340,
+            "coverage": 0.9077258064516129
+          },
+          {
+            "element": "Sb",
+            "n": 338,
+            "coverage": 0.9062175324675326
+          },
+          {
+            "element": "Ba",
+            "n": 269,
+            "coverage": 0.9001046025104603
+          },
+          {
+            "element": "Si",
+            "n": 260,
+            "coverage": 0.9047173913043478
+          },
+          {
+            "element": "Sn",
+            "n": 258,
+            "coverage": 0.9064912280701755
+          },
+          {
+            "element": "B",
+            "n": 238,
+            "coverage": 0.8986057692307692
+          },
+          {
+            "element": "As",
+            "n": 235,
+            "coverage": 0.9084878048780489
+          },
+          {
+            "element": "Bi",
+            "n": 232,
+            "coverage": 0.905569306930693
+          },
+          {
+            "element": "Al",
+            "n": 224,
+            "coverage": 0.8967525773195878
+          },
+          {
+            "element": "Cd",
+            "n": 224,
+            "coverage": 0.90909793814433
+          },
+          {
+            "element": "Zn",
+            "n": 213,
+            "coverage": 0.9025136612021857
+          }
+        ]
+      },
+      "50": {
+        "macro": 0.9013140831741213,
+        "n_elements": 20,
+        "per_element": [
+          {
+            "element": "O",
+            "n": 1090,
+            "coverage": 0.8951538461538461
+          },
+          {
+            "element": "Se",
+            "n": 676,
+            "coverage": 0.9079952076677316
+          },
+          {
+            "element": "S",
+            "n": 652,
+            "coverage": 0.8978405315614618
+          },
+          {
+            "element": "Te",
+            "n": 418,
+            "coverage": 0.9003396739130435
+          },
+          {
+            "element": "Cu",
+            "n": 390,
+            "coverage": 0.9078235294117647
+          },
+          {
+            "element": "Ga",
+            "n": 371,
+            "coverage": 0.9009968847352025
+          },
+          {
+            "element": "In",
+            "n": 366,
+            "coverage": 0.9008069620253164
+          },
+          {
+            "element": "Ge",
+            "n": 354,
+            "coverage": 0.9020065789473684
+          },
+          {
+            "element": "Li",
+            "n": 346,
+            "coverage": 0.9033108108108108
+          },
+          {
+            "element": "P",
+            "n": 340,
+            "coverage": 0.9031034482758622
+          },
+          {
+            "element": "Sb",
+            "n": 338,
+            "coverage": 0.9009201388888889
+          },
+          {
+            "element": "Ba",
+            "n": 269,
+            "coverage": 0.8994292237442923
+          },
+          {
+            "element": "Si",
+            "n": 260,
+            "coverage": 0.9002619047619049
+          },
+          {
+            "element": "Sn",
+            "n": 258,
+            "coverage": 0.9013701923076922
+          },
+          {
+            "element": "B",
+            "n": 238,
+            "coverage": 0.8980319148936169
+          },
+          {
+            "element": "As",
+            "n": 235,
+            "coverage": 0.9064054054054054
+          },
+          {
+            "element": "Bi",
+            "n": 232,
+            "coverage": 0.9040934065934068
+          },
+          {
+            "element": "Al",
+            "n": 224,
+            "coverage": 0.8980747126436782
+          },
+          {
+            "element": "Cd",
+            "n": 224,
+            "coverage": 0.9017528735632183
+          },
+          {
+            "element": "Zn",
+            "n": 213,
+            "coverage": 0.8965644171779141
+          }
+        ]
+      },
+      "100": {
+        "macro": 0.9017961790751048,
+        "n_elements": 11,
+        "per_element": [
+          {
+            "element": "O",
+            "n": 1090,
+            "coverage": 0.8989545454545456
+          },
+          {
+            "element": "Se",
+            "n": 676,
+            "coverage": 0.9055121527777777
+          },
+          {
+            "element": "S",
+            "n": 652,
+            "coverage": 0.8998460144927537
+          },
+          {
+            "element": "Te",
+            "n": 418,
+            "coverage": 0.8984276729559749
+          },
+          {
+            "element": "Cu",
+            "n": 390,
+            "coverage": 0.9021551724137931
+          },
+          {
+            "element": "Ga",
+            "n": 371,
+            "coverage": 0.9023616236162363
+          },
+          {
+            "element": "In",
+            "n": 366,
+            "coverage": 0.9023684210526315
+          },
+          {
+            "element": "Ge",
+            "n": 354,
+            "coverage": 0.9033267716535431
+          },
+          {
+            "element": "Li",
+            "n": 346,
+            "coverage": 0.9019918699186992
+          },
+          {
+            "element": "P",
+            "n": 340,
+            "coverage": 0.9046666666666667
+          },
+          {
+            "element": "Sb",
+            "n": 338,
+            "coverage": 0.9001470588235295
+          }
+        ]
+      }
+    },
+    "pilot_widths": {
+      "10": {
+        "width_ratio_median": 1.4706242380437269,
+        "width_ratio_max": 3.4340817516647673,
+        "coverage_macro": 0.935916257849442,
+        "n_elements": 20
+      },
+      "20": {
+        "width_ratio_median": 1.2219584608020988,
+        "width_ratio_max": 3.1603756672953005,
+        "coverage_macro": 0.9187509709322514,
+        "n_elements": 20
+      },
+      "50": {
+        "width_ratio_median": 1.1331108883908967,
+        "width_ratio_max": 3.087813982488365,
+        "coverage_macro": 0.9090842245058175,
+        "n_elements": 20
+      }
+    },
+    "freq_rho": -0.23166605624769823,
+    "freq_p": 0.32571154676898156,
+    "freq_rho_leave_one_out": [
+      -0.30188682151483226,
+      -0.10355420040334362
+    ]
+  },
+  "steels": {
+    "compound_ratio": 1.784002909392917,
+    "cluster_sizes": [
+      70,
+      32,
+      28,
+      21,
+      28,
+      62,
+      39,
+      32
+    ],
+    "cluster_weighted_inflation": 2.38927531448958,
+    "cluster_macro_inflation": 2.5712299749027734,
+    "coverage_macro": 0.8497316636851521,
+    "coverage_incidence": 0.7983193277310925,
+    "coverage_median": 0.8497316636851521,
+    "coverage_meta_macro": 0.8205128205128205,
+    "coverage_oracle_macro": 0.9189624329159213,
+    "pilot": {
+      "5": {
+        "macro": 0.833,
+        "n_elements": 2,
+        "per_element": [
+          {
+            "element": "Ti",
+            "n": 195,
+            "coverage": 0.8419210526315788
+          },
+          {
+            "element": "N",
+            "n": 43,
+            "coverage": 0.8240789473684211
+          }
+        ]
+      },
+      "10": {
+        "macro": 0.9101248976248977,
+        "n_elements": 2,
+        "per_element": [
+          {
+            "element": "Ti",
+            "n": 195,
+            "coverage": 0.9091891891891892
+          },
+          {
+            "element": "N",
+            "n": 43,
+            "coverage": 0.9110606060606061
+          }
+        ]
+      },
+      "20": {
+        "macro": 0.9050857142857143,
+        "n_elements": 1,
+        "per_element": [
+          {
+            "element": "Ti",
+            "n": 195,
+            "coverage": 0.9050857142857143
+          }
+        ]
+      },
+      "30": {
+        "macro": 0.9037878787878788,
+        "n_elements": 1,
+        "per_element": [
+          {
+            "element": "Ti",
+            "n": 195,
+            "coverage": 0.9037878787878788
+          }
+        ]
+      },
+      "50": {
+        "macro": 0.9028965517241379,
+        "n_elements": 1,
+        "per_element": [
+          {
+            "element": "Ti",
+            "n": 195,
+            "coverage": 0.9028965517241379
+          }
+        ]
+      },
+      "100": {
+        "macro": null,
+        "n_elements": 0,
+        "per_element": []
+      }
+    },
+    "pilot_widths": {
+      "10": {
+        "width_ratio_median": 1.7181291987403275,
+        "width_ratio_max": 2.390056708393916,
+        "coverage_macro": 0.9485390578413835,
+        "n_elements": 2
+      },
+      "20": {
+        "width_ratio_median": 1.287509110875811,
+        "width_ratio_max": 1.7454656070737793,
+        "coverage_macro": 0.926654740608229,
+        "n_elements": 2
+      },
+      "50": {
+        "width_ratio_median": 1.547569271168096,
+        "width_ratio_max": 1.547569271168096,
+        "coverage_macro": 0.9076923076923077,
+        "n_elements": 1
+      }
+    },
+    "freq_rho": -0.9999999999999999,
+    "freq_p": NaN,
+    "freq_rho_leave_one_out": [
+      NaN,
+      NaN
+    ]
+  },
+  "phonons": {
+    "compound_ratio": 2.229944756142752,
+    "cluster_sizes": [
+      323,
+      123,
+      88,
+      82,
+      123,
+      60,
+      398,
+      68
+    ],
+    "cluster_weighted_inflation": 3.145171826986076,
+    "cluster_macro_inflation": 2.926416563865418,
+    "coverage_macro": 0.7470707859034292,
+    "coverage_incidence": 0.6781263429308122,
+    "coverage_median": 0.8777777777777778,
+    "coverage_meta_macro": 0.7741740261636106,
+    "coverage_oracle_macro": 0.9144725504628614,
+    "pilot": {
+      "5": {
+        "macro": 0.8380580204073036,
+        "n_elements": 20,
+        "per_element": [
+          {
+            "element": "O",
+            "n": 360,
+            "coverage": 0.842394366197183
+          },
+          {
+            "element": "K",
+            "n": 166,
+            "coverage": 0.830496894409938
+          },
+          {
+            "element": "F",
+            "n": 148,
+            "coverage": 0.8356993006993007
+          },
+          {
+            "element": "Cs",
+            "n": 140,
+            "coverage": 0.8569259259259261
+          },
+          {
+            "element": "S",
+            "n": 134,
+            "coverage": 0.8434883720930233
+          },
+          {
+            "element": "Li",
+            "n": 126,
+            "coverage": 0.8349586776859503
+          },
+          {
+            "element": "Rb",
+            "n": 123,
+            "coverage": 0.8403389830508474
+          },
+          {
+            "element": "P",
+            "n": 113,
+            "coverage": 0.8469444444444446
+          },
+          {
+            "element": "Ba",
+            "n": 108,
+            "coverage": 0.8367961165048544
+          },
+          {
+            "element": "Se",
+            "n": 96,
+            "coverage": 0.8210439560439562
+          },
+          {
+            "element": "N",
+            "n": 94,
+            "coverage": 0.8418539325842695
+          },
+          {
+            "element": "Ca",
+            "n": 90,
+            "coverage": 0.844764705882353
+          },
+          {
+            "element": "Te",
+            "n": 84,
+            "coverage": 0.854873417721519
+          },
+          {
+            "element": "Sr",
+            "n": 84,
+            "coverage": 0.8397468354430379
+          },
+          {
+            "element": "As",
+            "n": 81,
+            "coverage": 0.8328947368421052
+          },
+          {
+            "element": "Cu",
+            "n": 81,
+            "coverage": 0.8413815789473683
+          },
+          {
+            "element": "Sb",
+            "n": 78,
+            "coverage": 0.8294520547945206
+          },
+          {
+            "element": "Cl",
+            "n": 77,
+            "coverage": 0.8289583333333335
+          },
+          {
+            "element": "Na",
+            "n": 76,
+            "coverage": 0.8402112676056339
+          },
+          {
+            "element": "Zn",
+            "n": 68,
+            "coverage": 0.817936507936508
+          }
+        ]
+      },
+      "10": {
+        "macro": 0.9123455677787856,
+        "n_elements": 20,
+        "per_element": [
+          {
+            "element": "O",
+            "n": 360,
+            "coverage": 0.9102285714285715
+          },
+          {
+            "element": "K",
+            "n": 166,
+            "coverage": 0.9120192307692306
+          },
+          {
+            "element": "F",
+            "n": 148,
+            "coverage": 0.9055434782608697
+          },
+          {
+            "element": "Cs",
+            "n": 140,
+            "coverage": 0.9103846153846155
+          },
+          {
+            "element": "S",
+            "n": 134,
+            "coverage": 0.9187096774193548
+          },
+          {
+            "element": "Li",
+            "n": 126,
+            "coverage": 0.913146551724138
+          },
+          {
+            "element": "Rb",
+            "n": 123,
+            "coverage": 0.9071238938053097
+          },
+          {
+            "element": "P",
+            "n": 113,
+            "coverage": 0.9179126213592234
+          },
+          {
+            "element": "Ba",
+            "n": 108,
+            "coverage": 0.9104081632653062
+          },
+          {
+            "element": "Se",
+            "n": 96,
+            "coverage": 0.9057558139534885
+          },
+          {
+            "element": "N",
+            "n": 94,
+            "coverage": 0.9108333333333334
+          },
+          {
+            "element": "Ca",
+            "n": 90,
+            "coverage": 0.925125
+          },
+          {
+            "element": "Te",
+            "n": 84,
+            "coverage": 0.9151351351351351
+          },
+          {
+            "element": "Sr",
+            "n": 84,
+            "coverage": 0.925810810810811
+          },
+          {
+            "element": "As",
+            "n": 81,
+            "coverage": 0.9070422535211268
+          },
+          {
+            "element": "Cu",
+            "n": 81,
+            "coverage": 0.9152816901408451
+          },
+          {
+            "element": "Sb",
+            "n": 78,
+            "coverage": 0.9083823529411765
+          },
+          {
+            "element": "Cl",
+            "n": 77,
+            "coverage": 0.9038805970149252
+          },
+          {
+            "element": "Na",
+            "n": 76,
+            "coverage": 0.9215151515151515
+          },
+          {
+            "element": "Zn",
+            "n": 68,
+            "coverage": 0.9026724137931035
+          }
+        ]
+      },
+      "20": {
+        "macro": 0.9058637156587273,
+        "n_elements": 20,
+        "per_element": [
+          {
+            "element": "O",
+            "n": 360,
+            "coverage": 0.9100588235294118
+          },
+          {
+            "element": "K",
+            "n": 166,
+            "coverage": 0.905376712328767
+          },
+          {
+            "element": "F",
+            "n": 148,
+            "coverage": 0.900390625
+          },
+          {
+            "element": "Cs",
+            "n": 140,
+            "coverage": 0.9071666666666667
+          },
+          {
+            "element": "S",
+            "n": 134,
+            "coverage": 0.9107017543859649
+          },
+          {
+            "element": "Li",
+            "n": 126,
+            "coverage": 0.9125471698113208
+          },
+          {
+            "element": "Rb",
+            "n": 123,
+            "coverage": 0.9063592233009709
+          },
+          {
+            "element": "P",
+            "n": 113,
+            "coverage": 0.9019354838709677
+          },
+          {
+            "element": "Ba",
+            "n": 108,
+            "coverage": 0.9042613636363636
+          },
+          {
+            "element": "Se",
+            "n": 96,
+            "coverage": 0.8967763157894737
+          },
+          {
+            "element": "N",
+            "n": 94,
+            "coverage": 0.9068918918918919
+          },
+          {
+            "element": "Ca",
+            "n": 90,
+            "coverage": 0.9050714285714286
+          },
+          {
+            "element": "Te",
+            "n": 84,
+            "coverage": 0.9059375
+          },
+          {
+            "element": "Sr",
+            "n": 84,
+            "coverage": 0.906328125
+          },
+          {
+            "element": "As",
+            "n": 81,
+            "coverage": 0.908360655737705
+          },
+          {
+            "element": "Cu",
+            "n": 81,
+            "coverage": 0.9101639344262296
+          },
+          {
+            "element": "Sb",
+            "n": 78,
+            "coverage": 0.9050862068965517
+          },
+          {
+            "element": "Cl",
+            "n": 77,
+            "coverage": 0.8946491228070176
+          },
+          {
+            "element": "Na",
+            "n": 76,
+            "coverage": 0.9147321428571428
+          },
+          {
+            "element": "Zn",
+            "n": 68,
+            "coverage": 0.9044791666666668
+          }
+        ]
+      },
+      "30": {
+        "macro": 0.9038846207461981,
+        "n_elements": 12,
+        "per_element": [
+          {
+            "element": "O",
+            "n": 360,
+            "coverage": 0.9065454545454545
+          },
+          {
+            "element": "K",
+            "n": 166,
+            "coverage": 0.9019117647058823
+          },
+          {
+            "element": "F",
+            "n": 148,
+            "coverage": 0.9033898305084744
+          },
+          {
+            "element": "Cs",
+            "n": 140,
+            "coverage": 0.9034090909090909
+          },
+          {
+            "element": "S",
+            "n": 134,
+            "coverage": 0.9038942307692307
+          },
+          {
+            "element": "Li",
+            "n": 126,
+            "coverage": 0.9090104166666666
+          },
+          {
+            "element": "Rb",
+            "n": 123,
+            "coverage": 0.902043010752688
+          },
+          {
+            "element": "P",
+            "n": 113,
+            "coverage": 0.9043373493975904
+          },
+          {
+            "element": "Ba",
+            "n": 108,
+            "coverage": 0.9044871794871796
+          },
+          {
+            "element": "Se",
+            "n": 96,
+            "coverage": 0.9012121212121212
+          },
+          {
+            "element": "N",
+            "n": 94,
+            "coverage": 0.904375
+          },
+          {
+            "element": "Ca",
+            "n": 90,
+            "coverage": 0.902
+          }
+        ]
+      },
+      "50": {
+        "macro": 0.9015864849833148,
+        "n_elements": 2,
+        "per_element": [
+          {
+            "element": "O",
+            "n": 360,
+            "coverage": 0.902741935483871
+          },
+          {
+            "element": "K",
+            "n": 166,
+            "coverage": 0.9004310344827587
+          }
+        ]
+      },
+      "100": {
+        "macro": 0.9034423076923077,
+        "n_elements": 1,
+        "per_element": [
+          {
+            "element": "O",
+            "n": 360,
+            "coverage": 0.9034423076923077
+          }
+        ]
+      }
+    },
+    "pilot_widths": {
+      "10": {
+        "width_ratio_median": 1.6470191223233845,
+        "width_ratio_max": 9.149662142678437,
+        "coverage_macro": 0.9437004285805457,
+        "n_elements": 20
+      },
+      "20": {
+        "width_ratio_median": 1.3339819884950785,
+        "width_ratio_max": 8.380756213368645,
+        "coverage_macro": 0.9258930212794058,
+        "n_elements": 20
+      },
+      "50": {
+        "width_ratio_median": 1.2399168532872413,
+        "width_ratio_max": 7.458511568573933,
+        "coverage_macro": 0.9152463599866708,
+        "n_elements": 20
+      }
+    },
+    "freq_rho": -0.43115136358838474,
+    "freq_p": 0.05769959180866406,
+    "freq_rho_leave_one_out": [
+      -0.5434593841691797,
+      -0.35557520288936645
+    ]
+  },
+  "steels_size_control": {
+    "Ti": {
+      "n_train": 117,
+      "n_test": 195,
+      "loeo_mae": 231.02293293711824,
+      "size_matched_mean": 88.1626174561779,
+      "size_matched_sd": 10.2567523229066,
+      "random_within": 121.11872672545624
+    },
+    "N": {
+      "n_train": 269,
+      "n_test": 43,
+      "loeo_mae": 120.73622057289582,
+      "size_matched_mean": 17.640408349561923,
+      "size_matched_sd": 8.28437401372218,
+      "random_within": 111.26200736492852
+    }
+  }
+}

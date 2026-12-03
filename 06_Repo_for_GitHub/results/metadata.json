@@ -1,0 +1,164 @@
+{
+  "expt_gap": {
+    "n": 4604,
+    "n_held_out": 20,
+    "weighted_ratio": 1.7239376237215616,
+    "weighted_ci": [
+      1.4764573365273865,
+      1.910393465481486
+    ],
+    "compound_ratio": 1.6745333194938132,
+    "cluster_sizes": [
+      1004,
+      587,
+      567,
+      166,
+      275,
+      127,
+      186,
+      1692
+    ],
+    "cluster_weighted_inflation": 1.6779547146872735,
+    "coverage_macro": 0.8202687318409886,
+    "coverage_incidence": 0.7756872164398185,
+    "coverage_median": 0.8834752702260072,
+    "coverage_matched": 0.8369587005522483,
+    "coverage_oracle": 0.9044033839924225,
+    "pilot_widths": {
+      "10": {
+        "width_ratio_median": 1.4706242380437269,
+        "width_ratio_max": 3.4340817516647673,
+        "coverage_macro": 0.935916257849442,
+        "n_elements": 20
+      },
+      "20": {
+        "width_ratio_median": 1.2219584608020988,
+        "width_ratio_max": 3.1603756672953005,
+        "coverage_macro": 0.9187509709322514,
+        "n_elements": 20
+      },
+      "50": {
+        "width_ratio_median": 1.1331108883908967,
+        "width_ratio_max": 3.087813982488365,
+        "coverage_macro": 0.9090842245058175,
+        "n_elements": 20
+      }
+    },
+    "pilot_n_elements": {
+      "5": 20,
+      "10": 20,
+      "20": 20,
+      "30": 20,
+      "50": 20,
+      "100": 11
+    }
+  },
+  "steels": {
+    "n": 312,
+    "n_held_out": 2,
+    "weighted_ratio": 1.768903244701473,
+    "weighted_ci": [
+      1.0851522764360417,
+      1.9074088638727635
+    ],
+    "compound_ratio": 1.784002909392917,
+    "cluster_sizes": [
+      70,
+      32,
+      28,
+      21,
+      28,
+      62,
+      39,
+      32
+    ],
+    "cluster_weighted_inflation": 2.38927531448958,
+    "coverage_macro": 0.8497316636851521,
+    "coverage_incidence": 0.7983193277310925,
+    "coverage_median": 0.8497316636851521,
+    "coverage_matched": 0.8205128205128205,
+    "coverage_oracle": 0.9189624329159213,
+    "pilot_widths": {
+      "10": {
+        "width_ratio_median": 1.7181291987403275,
+        "width_ratio_max": 2.390056708393916,
+        "coverage_macro": 0.9485390578413835,
+        "n_elements": 2
+      },
+      "20": {
+        "width_ratio_median": 1.287509110875811,
+        "width_ratio_max": 1.7454656070737793,
+        "coverage_macro": 0.926654740608229,
+        "n_elements": 2
+      },
+      "50": {
+        "width_ratio_median": 1.547569271168096,
+        "width_ratio_max": 1.547569271168096,
+        "coverage_macro": 0.9076923076923077,
+        "n_elements": 1
+      }
+    },
+    "pilot_n_elements": {
+      "5": 2,
+      "10": 2,
+      "20": 1,
+      "30": 1,
+      "50": 1,
+      "100": 0
+    }
+  },
+  "phonons": {
+    "n": 1265,
+    "n_held_out": 20,
+    "weighted_ratio": 2.1850741784845216,
+    "weighted_ci": [
+      1.3162308413448425,
+      2.984635392597755
+    ],
+    "compound_ratio": 2.229944756142752,
+    "cluster_sizes": [
+      323,
+      123,
+      88,
+      82,
+      123,
+      60,
+      398,
+      68
+    ],
+    "cluster_weighted_inflation": 3.145171826986076,
+    "coverage_macro": 0.7470707859034292,
+    "coverage_incidence": 0.6781263429308122,
+    "coverage_median": 0.8777777777777778,
+    "coverage_matched": 0.7741740261636106,
+    "coverage_oracle": 0.9144725504628614,
+    "pilot_widths": {
+      "10": {
+        "width_ratio_median": 1.6470191223233845,
+        "width_ratio_max": 9.149662142678437,
+        "coverage_macro": 0.9437004285805457,
+        "n_elements": 20
+      },
+      "20": {
+        "width_ratio_median": 1.3339819884950785,
+        "width_ratio_max": 8.380756213368645,
+        "coverage_macro": 0.9258930212794058,
+        "n_elements": 20
+      },
+      "50": {
+        "width_ratio_median": 1.2399168532872413,
+        "width_ratio_max": 7.458511568573933,
+        "coverage_macro": 0.9152463599866708,
+        "n_elements": 20
+      }
+    },
+    "pilot_n_elements": {
+      "5": 20,
+      "10": 20,
+      "20": 20,
+      "30": 12,
+      "50": 2,
+      "100": 1
+    }
+  }
+}

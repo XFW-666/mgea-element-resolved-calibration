@@ -1,0 +1,83 @@
+{
+  "steels_size_control": {
+    "Ti": {
+      "n_element": 195,
+      "n_train": 117,
+      "n_test": 97,
+      "size_matched_mean": 153.84603840112234,
+      "size_matched_sd": 25.25641731003704,
+      "random_within_mean": 118.44900067817575,
+      "loeo_full_test_mae": 231.02293293711824
+    },
+    "N": {
+      "n_element": 43,
+      "n_train": 269,
+      "n_test": 21,
+      "size_matched_mean": 116.75403632090523,
+      "size_matched_sd": 17.51170291608195,
+      "random_within_mean": 109.79820489883565,
+      "loeo_full_test_mae": 120.73622057289582
+    }
+  },
+  "novelty_loeo": {
+    "expt_gap": {
+      "rho_magpie": 0.17900798942712298,
+      "p_magpie": 5.3136642611651914e-55,
+      "rho_frac": 0.09949802105026156,
+      "p_frac": 5.95929642568464e-18,
+      "within_element_magpie_median": -0.12150457237176798,
+      "target": "abs_error",
+      "n": 7494
+    },
+    "phonons": {
+      "rho_magpie": 0.37698025410321834,
+      "p_magpie": 1.7908753197031055e-79,
+      "rho_frac": 0.29984373044984375,
+      "p_frac": 1.505008904417195e-49,
+      "within_element_magpie_median": 0.09166445903602119,
+      "target": "abs_error",
+      "n": 2327
+    },
+    "glass": {
+      "rho_magpie": 0.2374206640889736,
+      "p_magpie": 6.078647882421475e-191,
+      "rho_frac": 0.10482934038204404,
+      "p_frac": 7.267458754375137e-38,
+      "within_element_magpie_median": 0.1847888316733955,
+      "target": "log_loss",
+      "n": 14976
+    },
+    "expt_is_metal": {
+      "rho_magpie": 0.3948731228563746,
+      "p_magpie": 7.115780362607169e-299,
+      "rho_frac": 0.2813051413775552,
+      "p_frac": 2.0088100691880885e-146,
+      "within_element_magpie_median": 0.15538339226352813,
+      "target": "log_loss",
+      "n": 8057
+    }
+  },
+  "coverage_bootstrap": {
+    "expt_gap": {
+      "macro": 0.8202687318409886,
+      "ci": [
+        0.7513490779503061,
+        0.8811291753294875
+      ]
+    },
+    "steels": {
+      "macro": 0.8497316636851521,
+      "ci": [
+        0.7692307692307693,
+        0.9302325581395349
+      ]
+    },
+    "phonons": {
+      "macro": 0.7470707859034292,
+      "ci": [
+        0.6120964470854551,
+        0.8636304556698511
+      ]
+    }
+  }
+}

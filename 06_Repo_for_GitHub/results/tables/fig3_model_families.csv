@@ -1,0 +1,7 @@
+corpus,model,random,holdout,ratio
+expt_gap,gradient_boosting,0.4119,0.6506,1.58
+expt_gap,random_forest,0.4496,0.77,1.713
+expt_gap,ridge,0.9732,0.862,0.886
+phonons,gradient_boosting,56.4515,103.8521,1.84
+phonons,random_forest,70.8899,132.4867,1.869
+phonons,ridge,153.1637,250.5832,1.636

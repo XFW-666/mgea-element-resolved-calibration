@@ -1,0 +1,16 @@
+corpus,n_pilots,coverage
+expt_gap,5,0.8364
+expt_gap,10,0.91
+expt_gap,20,0.9049
+expt_gap,30,0.904
+expt_gap,50,0.9013
+steels,5,0.833
+steels,10,0.9101
+steels,20,0.9051
+steels,30,0.9038
+steels,50,0.9029
+phonons,5,0.8381
+phonons,10,0.9123
+phonons,20,0.9059
+phonons,30,0.9039
+phonons,50,0.9016
